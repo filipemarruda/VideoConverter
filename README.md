@@ -1,8 +1,8 @@
 # VideoConverter
-This service is hosted on amazon web services and uses encoding.com video converter service. When you upload your video file this is saved in an arbitrary amazon s3 bucket and a request to the encoding.com converter workers is triggered. This ones will convert your video and put back to the amazon s3 bucket in the mp4 format, ready to be played by any web browser player. After that we will redirect you to a page witch contains a HTML5 video tag pointing to the converted video.
+This service is hosted on amazon web services and uses encoding.com video converter service. When you upload your video file this is saved in an arbitrary amazon s3 bucket and a request to the encoding.com converter workers is triggered. These will convert your video and put back to the amazon s3 bucket in the mp4 format, ready to be played by any web browser player. After that we will redirect you to a page which contains a HTML5 video tag pointing to the converted video.
 
 ## Configuration instructions
-If you decide to use this project, remember to put your credencials(**AWSAccessKey**, **AWSSecretKey**, **EncodingUserId**, **EncodingUserKey**) and S3 bucket(**S3Bucket**) name in the properties file:
+If you decide to use this project, remember to put your credentials (**AWSAccessKey**, **AWSSecretKey**, **EncodingUserId**, **EncodingUserKey**) and S3 bucket(**S3Bucket**) name in the properties file:
 > *src/main/resources/Sambatech.properties*
 
 ## list of files included
